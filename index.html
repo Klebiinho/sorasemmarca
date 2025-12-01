@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sora Video Downloader - Premium AI Video Saver</title>
+    <meta name="description" content="Download Sora videos instantly with our premium, futuristic downloader. Save AI-generated videos in high quality.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <nav class="navbar glass">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-infinity"></i></span>
+                Save<span class="highlight">Sora</span>
+            </a>
+            
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-to">How to Use</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li class="mobile-only"><a href="#download" class="btn-primary glow-effect">Get Started</a></li>
+            </ul>
+            <a href="#download" class="btn-primary glow-effect desktop-only">Get Started</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1 class="hero-title fade-in-up">
+                    Download <span class="text-gradient">Sora Videos</span><br>
+                    Into The Future
+                </h1>
+                <p class="hero-subtitle fade-in-up delay-1">
+                    The most advanced, premium tool to save high-quality AI generated videos directly to your device.
+                </p>
+                
+                <div class="input-wrapper glass fade-in-up delay-2" id="download">
+                    <div class="input-group">
+                        <i class="fa-solid fa-link input-icon"></i>
+                        <input type="text" id="video-url" placeholder="Paste Sora video link here..." autocomplete="off">
+                        <button id="download-btn" class="btn-download">
+                            <span>Download</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="input-status" id="status-msg"></div>
+                </div>
+
+                <!-- Result Container (Hidden by default) -->
+                <div id="result-container" class="result-container glass fade-in-up" style="display: none;">
+                    <div class="result-content">
+                        <div class="video-thumbnail">
+                            <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                            <!-- Placeholder Image -->
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop" alt="Video Thumbnail">
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Futuristic Cityscape - Sora AI</h3>
+                            <div class="video-meta">
+                                <span><i class="fa-regular fa-clock"></i> 00:59</span>
+                                <span><i class="fa-solid fa-expand"></i> 1080p</span>
+                                <span><i class="fa-solid fa-file-video"></i> MP4</span>
+                            </div>
+                            <div class="download-actions">
+                                <a href="#" class="btn-primary btn-block" id="real-download-btn">
+                                    <i class="fa-solid fa-download"></i> Download HD
+                                </a>
+                                <a href="#" class="btn-secondary btn-block">
+                                    <i class="fa-solid fa-music"></i> Download Audio
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats fade-in-up delay-3">
+                    <div class="stat-item">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">Downloads</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">0s</span>
+                        <span class="stat-label">Latency</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4K</span>
+                        <span class="stat-label">Quality</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2 class="section-title text-center scroll-reveal">Why Choose <span class="highlight">SaveSora</span>?</h2>
+                <div class="features-grid">
+                    <div class="feature-card glass scroll-reveal">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3>Lightning Fast</h3>
+                        <p>Instant processing engine ensures your videos are ready in milliseconds.</p>
+                    </div>
+                    <div class="feature-card glass scroll-reveal delay-1">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3>Secure & Private</h3>
+                        <p>No logs, no tracking. Your downloads are completely anonymous and secure.</p>
+                    </div>
+                    <div class="feature-card glass scroll-reveal delay-2">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3>Original Quality</h3>
+                        <p>Get the raw file directly from the source without any compression or watermarks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-to" class="howto-section">
+            <div class="container">
+                <h2 class="section-title text-center scroll-reveal">How It <span class="highlight">Works</span></h2>
+                <div class="steps-container">
+                    <div class="step-item scroll-reveal">
+                        <div class="step-number">01</div>
+                        <div class="step-content glass">
+                            <h3>Copy Link</h3>
+                            <p>Find a Sora video you love and copy its share link.</p>
+                        </div>
+                    </div>
+                    <div class="step-item scroll-reveal delay-1">
+                        <div class="step-number">02</div>
+                        <div class="step-content glass">
+                            <h3>Paste URL</h3>
+                            <p>Paste the link into our futuristic input field above.</p>
+                        </div>
+                    </div>
+                    <div class="step-item scroll-reveal delay-2">
+                        <div class="step-number">03</div>
+                        <div class="step-content glass">
+                            <h3>Download</h3>
+                            <p>Hit the button and watch the magic happen instantly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <h2 class="section-title text-center scroll-reveal">Frequently Asked <span class="highlight">Questions</span></h2>
+                <div class="faq-container glass scroll-reveal">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is SaveSora free to use?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, SaveSora is completely free to use. You can download as many videos as you want without any hidden costs.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Does it support 4K downloads?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! We support the highest quality available from the source, including 1080p and 4K resolutions.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is it safe?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Your safety is our priority. We do not store any of your downloaded videos or track your personal information.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Does it work on mobile?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, our site is fully responsive and works perfectly on iOS and Android devices.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer glass-top">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon"><i class="fa-solid fa-infinity"></i></span>
+                Save<span class="highlight">Sora</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="copyright">
+                &copy; 2025 SaveSora. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
